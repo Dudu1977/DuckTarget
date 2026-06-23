@@ -1,0 +1,13 @@
+plugins {
+    `java-library`
+}
+
+java {
+    sourceCompatibility = JavaVersion.VERSION_17
+    targetCompatibility = JavaVersion.VERSION_17
+}
+
+dependencies {
+    api("com.badlogicgames.gdx:gdx:${rootProject.extra["gdxVersion"]}")
+}
+
